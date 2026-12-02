@@ -22,6 +22,22 @@ Proyecto de ingeniería de datos para analizar las matrículas y resultados de l
 - Git
 - (Opcional) PostgreSQL 14+
 
+## Arquitectura y flujo del dato
+
+El proyecto Oferta Académica utiliza una arquitectura ETL Batch
+para procesar la información de matrículas y notas académicas.
+
+![Arquitectura y flujo del dato](docs/images/arquitectura-flujo-dato.svg)
+
+### Descripción del flujo
+
+1. **Fuente de datos:** Consolidado de Notas FabLab en Excel.
+2. **Ingesta:** lectura mediante Python y Pandas.
+3. **Procesamiento ETL:** limpieza, validación y anonimización.
+4. **Almacenamiento:** SQLite / PostgreSQL.
+5. **Visualización:** dashboard desarrollado con Streamlit.
+6. **Consumo:** indicadores para la gestión académica.
+
 ## Instalación local
 
 ```bash
