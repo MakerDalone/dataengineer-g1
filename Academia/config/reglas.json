@@ -1,0 +1,10 @@
+{
+  "periodo_inicial": 202620,
+  "nota_minima_aprobatoria": 12,
+  "nota_abandono": 0,
+  "clasificaciones": {
+    "cero": "Abandono / No asistió",
+    "menor_que_minima_y_mayor_que_cero": "Desaprobado",
+    "igual_o_mayor_que_minima": "Aprobado"
+  }
+}

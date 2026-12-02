@@ -1,0 +1,53 @@
+[
+  {
+    "id": "onshape",
+    "nombre_oficial": "Diseño 2d y 3d con Onshape",
+    "actividad_excel": "Diseño 2D y 3D con Onshape Asíncrono"
+  },
+  {
+    "id": "inventor",
+    "nombre_oficial": "Diseño 2d y 3d con Inventor",
+    "actividad_excel": "Diseño 2D y 3D con Inventor Asíncrono"
+  },
+  {
+    "id": "freecad",
+    "nombre_oficial": "Diseño 2d y 4d con Freecad",
+    "actividad_excel": "Diseño 2D y 3D con FreeCad Asíncrono",
+    "nota": "El nombre oficial recibido indica 4D; el Excel indica 3D. Confirmar."
+  },
+  {
+    "id": "arduino",
+    "nombre_oficial": "Programación con Arduino",
+    "actividad_excel": "Programación con Arduino Asíncrono"
+  },
+  {
+    "id": "publicacion-cientifica",
+    "nombre_oficial": "Publicación científica",
+    "actividad_excel": "Publicación Científica 360° Asíncrono"
+  },
+  {
+    "id": "easyeda",
+    "nombre_oficial": "Diseño PCB con EasyEDA",
+    "actividad_excel": "Diseño Electrónico PCB con EasyEDA Asíncrono"
+  },
+  {
+    "id": "kicad",
+    "nombre_oficial": "Diseño PCB con Kicad",
+    "actividad_excel": "Diseño Electrónico PCB con Kicad Asíncrono"
+  },
+  {
+    "id": "valorizacion",
+    "nombre_oficial": "Valorización de Proyectos",
+    "actividad_excel": "Valorización de Proyectos Maker Asíncrono"
+  },
+  {
+    "id": "patentes",
+    "nombre_oficial": "Patentes y protección",
+    "actividad_excel": "Gestión de Patentes y Protección Intelectual Asíncrono"
+  },
+  {
+    "id": "electronica-maker",
+    "nombre_oficial": "Electrónica para maker",
+    "actividad_excel": "Electrónica para Makers Asíncrono"
+  }
+]
